@@ -1,0 +1,11 @@
+Запустить:
+mkdir -p build
+cmake -S . -B build -DCMAKE_CXX_COMPILER=g++-14
+cmake --build build
+
+Затестить:
+ctest --test-dir build --output-on-failure
+
+Запустить приложение:
+echo "1333899" | ./build/oop_var13_app     # -> true
+echo "123450"  | ./build/oop_var13_app     # -> false

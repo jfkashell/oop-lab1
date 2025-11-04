@@ -1,0 +1,33 @@
+Start testing: Nov 04 12:25 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/1 Testing: pure_number_tests
+1/1 Test: pure_number_tests
+Command: "C:/projects/OOP-lab-1/build/pure_number_tests.exe"
+Directory: C:/projects/OOP-lab-1/build
+"pure_number_tests" start time: Nov 04 12:25 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\projects\OOP-lab-1\build\_deps\googletest-src\googletest\src\gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from PureNumber
+[ RUN      ] PureNumber.BasicTrue
+[       OK ] PureNumber.BasicTrue (0 ms)
+[ RUN      ] PureNumber.BasicFalse
+[       OK ] PureNumber.BasicFalse (0 ms)
+[ RUN      ] PureNumber.LeadingZeros
+[       OK ] PureNumber.LeadingZeros (0 ms)
+[----------] 3 tests from PureNumber (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 3 tests.
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"pure_number_tests" end time: Nov 04 12:25 RTZ 2 (çèìà)
+"pure_number_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 04 12:25 RTZ 2 (çèìà)

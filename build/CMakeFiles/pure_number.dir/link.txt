@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libpure_number.a CMakeFiles/pure_number.dir/src/pure_number.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libpure_number.a

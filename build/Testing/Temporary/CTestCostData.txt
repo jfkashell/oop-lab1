@@ -1,0 +1,2 @@
+pure_number_tests 1 0.236361
+---
